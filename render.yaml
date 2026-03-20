@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: mc-wss-proxy
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MC_HOST
+        value: lotsssj.aternos.me
+      - key: MC_PORT
+        value: "24362"

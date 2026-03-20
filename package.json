@@ -1,0 +1,15 @@
+{
+  "name": "mc-wss-proxy",
+  "version": "1.0.0",
+  "description": "Proxy WebSocket para conectar MCjs ao servidor Minecraft no Aternos",
+  "main": "proxy.js",
+  "scripts": {
+    "start": "node proxy.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
